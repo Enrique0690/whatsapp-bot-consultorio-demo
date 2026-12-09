@@ -1,0 +1,10 @@
+node_modules/
+.env
+.env.*
+!.env.example
+/datos/
+*.db
+*.db-*
+bot_sessions/
+*.log
+.DS_Store
