@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="671" height="700" viewBox="0 0 671 700" role="img" aria-label="Simulador del bot de WhatsApp del Consultorio Salud Vital">
+<style>text{font-family:'Cascadia Mono','SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace;font-size:14px;white-space:pre}.normal{fill:#e6edf3}.negrita{fill:#ffffff;font-weight:700}.cursiva{fill:#8b949e;font-style:italic}.cursivaNegrita{fill:#c9d1d9;font-style:italic;font-weight:700}.bot{fill:#3fb950;font-weight:700}.paciente{fill:#39c5cf;font-weight:700}.gris{fill:#6e7681}</style>
+<defs><clipPath id="vista"><rect x="0" y="36" width="671" height="664"/></clipPath></defs>
+<rect width="671" height="700" rx="10" fill="#0d1117"/>
+<rect width="671" height="36" rx="10" fill="#161b22"/><rect y="26" width="671" height="10" fill="#161b22"/>
+<circle cx="20" cy="18" r="6" fill="#ff5f57"/><circle cx="40" cy="18" r="6" fill="#febc2e"/><circle cx="60" cy="18" r="6" fill="#28c840"/>
+<text x="335.5" y="23" text-anchor="middle" class="gris" style="font-size:13px">bun run simular</text>
+<g clip-path="url(#vista)"><text x="18" y="59" xml:space="preserve"><tspan class="bot">┃ </tspan><tspan class="negrita">2.</tspan><tspan class="normal"> </tspan><tspan class="normal">❌ </tspan><tspan class="normal">No </tspan><tspan class="normal">agendar</tspan></text>
+
+<text x="18" y="97" xml:space="preserve"><tspan class="paciente">┃ </tspan><tspan class="paciente">Ana</tspan><tspan class="gris"> 10:07</tspan></text>
+<text x="18" y="116" xml:space="preserve"><tspan class="paciente">┃ </tspan><tspan class="normal">1</tspan></text>
+
+<text x="18" y="154" xml:space="preserve"><tspan class="bot">┃ </tspan><tspan class="bot">Salud Vital</tspan><tspan class="gris"> 10:07</tspan></text>
+<text x="18" y="173" xml:space="preserve"><tspan class="bot">┃ </tspan><tspan class="normal">✅ </tspan><tspan class="normal">¡Listo! </tspan><tspan class="normal">Su </tspan><tspan class="normal">cita </tspan><tspan class="normal">quedó </tspan><tspan class="normal">agendada. </tspan><tspan class="normal">Código: </tspan><tspan class="negrita">#1</tspan></text>
+<text x="18" y="192" xml:space="preserve"><tspan class="bot">┃ </tspan></text>
+<text x="18" y="211" xml:space="preserve"><tspan class="bot">┃ </tspan><tspan class="normal">👤 </tspan><tspan class="normal">Ana </tspan><tspan class="normal">Torres</tspan></text>
+<text x="18" y="230" xml:space="preserve"><tspan class="bot">┃ </tspan><tspan class="normal">🩺 </tspan><tspan class="normal">Pediatría </tspan><tspan class="normal">— </tspan><tspan class="normal">Dr. </tspan><tspan class="normal">Martín </tspan><tspan class="normal">Cevallos</tspan></text>
+<text x="18" y="249" xml:space="preserve"><tspan class="bot">┃ </tspan><tspan class="normal">📅 </tspan><tspan class="normal">Martes </tspan><tspan class="normal">8 </tspan><tspan class="normal">de </tspan><tspan class="normal">diciembre </tspan><tspan class="normal">a </tspan><tspan class="normal">las </tspan><tspan class="normal">08:30</tspan></text>
+<text x="18" y="268" xml:space="preserve"><tspan class="bot">┃ </tspan></text>
+<text x="18" y="287" xml:space="preserve"><tspan class="bot">┃ </tspan><tspan class="normal">📍 </tspan><tspan class="normal">Av. </tspan><tspan class="normal">de </tspan><tspan class="normal">los </tspan><tspan class="normal">Álamos </tspan><tspan class="normal">245 </tspan><tspan class="normal">y </tspan><tspan class="normal">Calle </tspan><tspan class="normal">Las </tspan><tspan class="normal">Palmas, </tspan><tspan class="normal">edificio </tspan><tspan class="normal">Torre </tspan><tspan class="normal">Médica, </tspan><tspan class="normal">piso </tspan></text>
+<text x="18" y="306" xml:space="preserve"><tspan class="bot">┃ </tspan><tspan class="normal">3, </tspan><tspan class="normal">consultorio </tspan><tspan class="normal">302 </tspan><tspan class="normal">(dirección </tspan><tspan class="normal">ficticia).</tspan></text>
+<text x="18" y="325" xml:space="preserve"><tspan class="bot">┃ </tspan><tspan class="normal">Le </tspan><tspan class="normal">pedimos </tspan><tspan class="normal">llegar </tspan><tspan class="normal">10 </tspan><tspan class="normal">minutos </tspan><tspan class="normal">antes. </tspan><tspan class="normal">Si </tspan><tspan class="normal">no </tspan><tspan class="normal">puede </tspan><tspan class="normal">asistir, </tspan><tspan class="normal">escriba </tspan><tspan class="negrita">menu</tspan><tspan class="normal"> </tspan><tspan class="normal">y </tspan></text>
+<text x="18" y="344" xml:space="preserve"><tspan class="bot">┃ </tspan><tspan class="normal">elija </tspan><tspan class="normal">la </tspan><tspan class="normal">opción </tspan><tspan class="negrita">2</tspan><tspan class="normal"> </tspan><tspan class="normal">para </tspan><tspan class="normal">cancelar.</tspan></text>
+
+<text x="18" y="382" xml:space="preserve"><tspan class="paciente">┃ </tspan><tspan class="paciente">Ana</tspan><tspan class="gris"> 10:08</tspan></text>
+<text x="18" y="401" xml:space="preserve"><tspan class="paciente">┃ </tspan><tspan class="normal">¿Aceptan </tspan><tspan class="normal">el </tspan><tspan class="normal">seguro </tspan><tspan class="normal">MediPlus?</tspan></text>
+
+<text x="18" y="439" xml:space="preserve"><tspan class="bot">┃ </tspan><tspan class="bot">Salud Vital</tspan><tspan class="gris"> 10:08</tspan></text>
+<text x="18" y="458" xml:space="preserve"><tspan class="bot">┃ </tspan><tspan class="normal">Aceptamos </tspan><tspan class="normal">Seguros </tspan><tspan class="normal">Andinos </tspan><tspan class="normal">(ficticio), </tspan><tspan class="normal">MediPlus </tspan><tspan class="normal">(ficticio), </tspan><tspan class="normal">Vida </tspan><tspan class="normal">Sana </tspan></text>
+<text x="18" y="477" xml:space="preserve"><tspan class="bot">┃ </tspan><tspan class="normal">Seguros </tspan><tspan class="normal">(ficticio). </tspan><tspan class="normal">Traiga </tspan><tspan class="normal">la </tspan><tspan class="normal">cédula </tspan><tspan class="normal">del </tspan><tspan class="normal">titular </tspan><tspan class="normal">y </tspan><tspan class="normal">el </tspan><tspan class="normal">carné </tspan><tspan class="normal">del </tspan><tspan class="normal">seguro.</tspan></text>
+<text x="18" y="496" xml:space="preserve"><tspan class="bot">┃ </tspan></text>
+<text x="18" y="515" xml:space="preserve"><tspan class="bot">┃ </tspan><tspan class="cursiva">Escriba </tspan><tspan class="cursivaNegrita">menu</tspan><tspan class="cursiva"> </tspan><tspan class="cursiva">para </tspan><tspan class="cursiva">ver </tspan><tspan class="cursiva">todas </tspan><tspan class="cursiva">las </tspan><tspan class="cursiva">opciones.</tspan></text>
+
+<text x="18" y="553" xml:space="preserve"><tspan class="paciente">┃ </tspan><tspan class="paciente">Ana</tspan><tspan class="gris"> 10:09</tspan></text>
+<text x="18" y="572" xml:space="preserve"><tspan class="paciente">┃ </tspan><tspan class="normal">¿Hacen </tspan><tspan class="normal">cirugías </tspan><tspan class="normal">de </tspan><tspan class="normal">rodilla?</tspan></text>
+
+<text x="18" y="610" xml:space="preserve"><tspan class="bot">┃ </tspan><tspan class="bot">Salud Vital</tspan><tspan class="gris"> 10:09</tspan></text>
+<text x="18" y="629" xml:space="preserve"><tspan class="bot">┃ </tspan><tspan class="normal">No </tspan><tspan class="normal">tengo </tspan><tspan class="normal">esa </tspan><tspan class="normal">información, </tspan><tspan class="normal">y </tspan><tspan class="normal">prefiero </tspan><tspan class="normal">no </tspan><tspan class="normal">darle </tspan><tspan class="normal">un </tspan><tspan class="normal">dato </tspan><tspan class="normal">incorrecto. </tspan><tspan class="normal">🙏</tspan></text>
+<text x="18" y="648" xml:space="preserve"><tspan class="bot">┃ </tspan><tspan class="normal">Escriba </tspan><tspan class="negrita">persona</tspan><tspan class="normal"> </tspan><tspan class="normal">y </tspan><tspan class="normal">un </tspan><tspan class="normal">miembro </tspan><tspan class="normal">del </tspan><tspan class="normal">equipo </tspan><tspan class="normal">le </tspan><tspan class="normal">responderá, </tspan><tspan class="normal">o </tspan><tspan class="negrita">menu</tspan><tspan class="normal"> </tspan><tspan class="normal">para </tspan><tspan class="normal">ver </tspan></text>
+<text x="18" y="667" xml:space="preserve"><tspan class="bot">┃ </tspan><tspan class="normal">las </tspan><tspan class="normal">opciones.</tspan></text>
+</g>
+</svg>
