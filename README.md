@@ -179,7 +179,7 @@ cp .env.example .env   # y complete los valores
 1. Entre a [Google AI Studio](https://aistudio.google.com/apikey) con una cuenta de Google y pulse **Create API key**.
 2. Póngala en `GEMINI_API_KEY`. El modelo se elige con `GEMINI_MODEL` (por defecto `gemini-3.8-flash`).
 
-Sin clave, el bot funciona igual y responde las preguntas libres por palabras clave. Si Gemini falla (cuota, red, clave inválida), el bot no se cae: ofrece hablar con una persona.
+Sin clave, el bot funciona igual y responde las preguntas libres por palabras clave. Si Gemini falla (tiempo agotado, saturación, cuota, red o respuesta vacía), el bot responde por palabras clave; ante un 503 o 429 reintenta una vez dentro del mismo límite de 12 segundos. Si tampoco encuentra la respuesta, ofrece hablar con una persona.
 
 ## Variables de entorno
 

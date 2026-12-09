@@ -1,4 +1,4 @@
-import { GoogleGenAI } from '@google/genai'
+import { ApiError, GoogleGenAI } from '@google/genai'
 import { listarPrecios, listarPreguntasFrecuentes, type Consultorio } from '../consultorio'
 
 export interface RespuestaAsistente {
@@ -15,7 +15,9 @@ const NO_SABE: RespuestaAsistente = { sabe: false, texto: '' }
 const MODELO_POR_DEFECTO = 'gemini-3.8-flash'
 const TEMPERATURA = 0.2
 const TOKENS_MAXIMOS_RESPUESTA = 400
-const TIEMPO_MAXIMO_RESPUESTA_MS = 15_000
+const TIEMPO_MAXIMO_RESPUESTA_MS = 12_000
+const ESPERA_ANTES_DE_REINTENTAR_MS = 1_000
+const ESTADOS_PARA_REINTENTAR = [429, 503]
 
 export function instruccionesDelSistema(config: Consultorio): string {
   const conocimiento = {
@@ -55,35 +57,52 @@ export class AsistenteGemini implements Asistente {
     config: Consultorio,
     apiKey: string,
     private readonly modelo: string,
+    private readonly respaldo: Asistente = new AsistentePalabrasClave(config),
   ) {
     this.cliente = new GoogleGenAI({ apiKey })
     this.instrucciones = instruccionesDelSistema(config)
   }
 
   async responder(pregunta: string): Promise<RespuestaAsistente> {
+    const limiteDeTiempo = AbortSignal.timeout(TIEMPO_MAXIMO_RESPUESTA_MS)
     try {
-      const respuesta = await this.cliente.models.generateContent({
-        model: this.modelo,
-        contents: pregunta,
-        config: {
-          systemInstruction: this.instrucciones,
-          temperature: TEMPERATURA,
-          maxOutputTokens: TOKENS_MAXIMOS_RESPUESTA,
-          abortSignal: AbortSignal.timeout(TIEMPO_MAXIMO_RESPUESTA_MS),
-        },
-      })
-      const texto = respuesta.text?.trim() ?? ''
-      if (!texto || texto.includes(NO_SE)) return NO_SABE
+      const texto = await this.generarConReintento(pregunta, limiteDeTiempo)
+      if (!texto) throw new Error('Gemini devolvió una respuesta vacía')
+      if (texto.includes(NO_SE)) return NO_SABE
       return { sabe: true, texto }
     } catch (error) {
-      // Sin IA disponible (cuota, red, clave inválida) el bot no se cae: ofrece una persona.
-      console.error('[gemini] No se pudo generar la respuesta:', (error as Error).message)
-      return NO_SABE
+      console.error('[gemini] No se pudo generar la respuesta, se usa el respaldo por palabras clave:', (error as Error).message)
+      return this.respaldo.responder(pregunta)
     }
+  }
+
+  private async generarConReintento(pregunta: string, limiteDeTiempo: AbortSignal): Promise<string> {
+    try {
+      return await this.generar(pregunta, limiteDeTiempo)
+    } catch (error) {
+      const esSaturacion = error instanceof ApiError && ESTADOS_PARA_REINTENTAR.includes(error.status)
+      if (!esSaturacion) throw error
+      await Bun.sleep(ESPERA_ANTES_DE_REINTENTAR_MS)
+      return this.generar(pregunta, limiteDeTiempo)
+    }
+  }
+
+  private async generar(pregunta: string, limiteDeTiempo: AbortSignal): Promise<string> {
+    const respuesta = await this.cliente.models.generateContent({
+      model: this.modelo,
+      contents: pregunta,
+      config: {
+        systemInstruction: this.instrucciones,
+        temperature: TEMPERATURA,
+        maxOutputTokens: TOKENS_MAXIMOS_RESPUESTA,
+        abortSignal: limiteDeTiempo,
+      },
+    })
+    return respuesta.text?.trim() ?? ''
   }
 }
 
-// Sin clave de Gemini el simulador y las pruebas siguen funcionando con búsqueda por palabras clave.
+// Sin clave de Gemini, o si Gemini falla, el bot responde con búsqueda por palabras clave.
 export class AsistentePalabrasClave implements Asistente {
   constructor(private readonly config: Consultorio) {}
 
