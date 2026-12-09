@@ -1,0 +1,101 @@
+{
+  "nombre": "Consultorio Salud Vital",
+  "aviso": "Negocio ficticio creado para una demostración. Los datos no corresponden a un consultorio real.",
+  "zonaHoraria": "America/Guayaquil",
+  "direccion": "Av. de los Álamos 245 y Calle Las Palmas, edificio Torre Médica, piso 3, consultorio 302 (dirección ficticia)",
+  "referencia": "Frente al parque Las Palmas. Hay parqueadero gratuito para pacientes en el subsuelo.",
+  "telefono": "+00 000 000 0000 (ficticio)",
+  "correo": "citas@saludvital.example",
+  "horarioAtencion": {
+    "texto": "Lunes a viernes de 08:00 a 17:00 (almuerzo de 13:00 a 14:00). Sábados de 08:00 a 12:00. Domingos y feriados cerrado.",
+    "semana": {
+      "lunes": [["08:00", "13:00"], ["14:00", "17:00"]],
+      "martes": [["08:00", "13:00"], ["14:00", "17:00"]],
+      "miercoles": [["08:00", "13:00"], ["14:00", "17:00"]],
+      "jueves": [["08:00", "13:00"], ["14:00", "17:00"]],
+      "viernes": [["08:00", "13:00"], ["14:00", "17:00"]],
+      "sabado": [["08:00", "12:00"]],
+      "domingo": []
+    }
+  },
+  "duracionCitaMinutos": 30,
+  "diasMaximosParaAgendar": 14,
+  "anticipacionMinimaMinutos": 60,
+  "especialidades": [
+    {
+      "id": "medicina-general",
+      "nombre": "Medicina general",
+      "medico": "Dra. Lucía Paredes",
+      "precio": 25,
+      "descripcion": "Chequeos, enfermedades comunes, certificados médicos y control de presión."
+    },
+    {
+      "id": "pediatria",
+      "nombre": "Pediatría",
+      "medico": "Dr. Martín Cevallos",
+      "precio": 30,
+      "descripcion": "Control de niño sano, vacunas y atención de niños de 0 a 16 años."
+    },
+    {
+      "id": "odontologia",
+      "nombre": "Odontología",
+      "medico": "Dra. Sofía Andrade",
+      "precio": 20,
+      "descripcion": "Revisión dental, limpieza (profilaxis) y curaciones. Tratamientos mayores se cotizan en consulta."
+    }
+  ],
+  "moneda": "USD",
+  "otrosPrecios": [
+    {
+      "servicio": "Limpieza dental (profilaxis)",
+      "precio": 35
+    },
+    {
+      "servicio": "Certificado médico",
+      "precio": 10
+    },
+    {
+      "servicio": "Toma de presión sin consulta",
+      "precio": 3
+    }
+  ],
+  "formasDePago": [
+    "Efectivo",
+    "Tarjeta de débito o crédito",
+    "Transferencia bancaria"
+  ],
+  "segurosAceptados": [
+    "Seguros Andinos (ficticio)",
+    "MediPlus (ficticio)",
+    "Vida Sana Seguros (ficticio)"
+  ],
+  "politicas": [
+    "Llegar 10 minutos antes de la cita.",
+    "Las citas se pueden cancelar sin costo hasta 2 horas antes.",
+    "Si llega más de 15 minutos tarde, la cita puede reprogramarse.",
+    "Los menores de edad deben venir acompañados de un adulto responsable.",
+    "Para usar el seguro, traer la cédula del titular y el carné del seguro."
+  ],
+  "preguntasFrecuentes": [
+    {
+      "pregunta": "¿Atienden emergencias?",
+      "respuesta": "No. El consultorio atiende solo consultas programadas. Ante una emergencia, llame al número de emergencias de su país o acuda al hospital más cercano.",
+      "palabrasClave": ["emergencia", "urgencia", "urgente"]
+    },
+    {
+      "pregunta": "¿Puedo cancelar mi cita?",
+      "respuesta": "Sí, sin costo hasta 2 horas antes. Escriba *menu* y elija la opción de consultar o cancelar su cita.",
+      "palabrasClave": ["cancelar", "anular", "reprogramar", "cambiar cita"]
+    },
+    {
+      "pregunta": "¿Atienden a niños?",
+      "respuesta": "Sí. Pediatría atiende de 0 a 16 años con el Dr. Martín Cevallos. Los menores deben venir con un adulto responsable.",
+      "palabrasClave": ["nino", "nina", "ninos", "bebe", "hijo", "hija", "pediatra"]
+    },
+    {
+      "pregunta": "¿Qué pasa si llego tarde?",
+      "respuesta": "Le pedimos llegar 10 minutos antes. Si llega más de 15 minutos tarde, la cita puede reprogramarse.",
+      "palabrasClave": ["tarde", "atraso", "retraso", "demora"]
+    }
+  ]
+}
