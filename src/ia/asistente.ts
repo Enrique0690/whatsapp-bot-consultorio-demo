@@ -12,7 +12,7 @@ export interface Asistente {
 
 const NO_SE = 'NO_SE'
 const NO_SABE: RespuestaAsistente = { sabe: false, texto: '' }
-const MODELO_POR_DEFECTO = 'gemini-3.8-flash'
+const MODELO_POR_DEFECTO = 'gemini-3.5-flash'
 const TEMPERATURA = 0.2
 const TOKENS_MAXIMOS_RESPUESTA = 400
 const TIEMPO_MAXIMO_RESPUESTA_MS = 12_000
